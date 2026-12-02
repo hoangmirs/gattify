@@ -15,7 +15,7 @@ app, and the `gattify:*` permissions in its capabilities.
 npm install tauri-plugin-gattify-api
 ```
 
-The package has a peer dependency on `@tauri-apps/api` 2.11.1.
+The package has a peer dependency on `@tauri-apps/api` 2.13.0 or a later 2.x.
 
 ## Use
 

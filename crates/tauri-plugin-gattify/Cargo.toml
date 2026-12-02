@@ -49,7 +49,7 @@ windows-future = { version = "=0.2.1", optional = true }
 
 [build-dependencies]
 serde_json.workspace = true
-tauri-plugin = { version = "=2.6.3", features = ["build"], optional = true }
+tauri-plugin = { version = "2.8.0", features = ["build"], optional = true }
 
 [dev-dependencies]
 futures-lite = "=2.6.1"

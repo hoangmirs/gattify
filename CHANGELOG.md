@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- The crate needs Tauri 2.13 and accepts any later 2.x. It no longer pins
+  `tauri` to one version, so an app can update Tauri without a new gattify.
+  The npm package needs `@tauri-apps/api` 2.13 or a later 2.x. The minimum
+  Rust version is 1.92, as Tauri 2.13 requires.
+
 ## 0.1.2 - 2026-11-15
 
 - An Android or iOS app no longer aborts when a native reply comes after Rust

@@ -71,7 +71,7 @@ class WireTest {
     val properties = characteristic.getJSONObject("properties")
     assertEquals(
       mapOf("read" to true, "write" to false, "writeWithoutResponse" to false, "notify" to true, "indicate" to false),
-      properties.keySet().associateWith { properties.getBoolean(it) },
+      properties.keys().asSequence().toSet().associateWith { properties.getBoolean(it) },
     )
   }
 
@@ -97,7 +97,7 @@ class WireTest {
   @Test
   fun `an event goes inside the owner envelope`() {
     val envelope = json(Events.envelope("webview:main", Events.scanStopped("scan-1")))
-    assertEquals(setOf("ownerId", "event"), envelope.keySet())
+    assertEquals(setOf("ownerId", "event"), envelope.keys().asSequence().toSet())
     assertEquals("webview:main", envelope.getString("ownerId"))
     val event = envelope.getJSONObject("event")
     assertEquals("scanStopped", event.getString("kind"))
@@ -170,7 +170,7 @@ class WireTest {
     val write = json(Events.serverWrite("server-1", "central-2", "peer/rx", byteArrayOf(9))).getJSONObject("payload")
     assertEquals(
       mapOf("serverId" to "server-1", "peerId" to "central-2", "characteristicKey" to "peer/rx", "valueBase64" to "CQ=="),
-      write.keySet().associateWith(write::getString),
+      write.keys().asSequence().toSet().associateWith(write::getString),
     )
     val value = json(Events.characteristicValue("subscription-1", byteArrayOf(0))).getJSONObject("payload")
     assertEquals("subscription-1", value.getString("subscriptionId"))

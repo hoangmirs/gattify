@@ -47,7 +47,7 @@ In the app's frontend folder:
 npm install tauri-plugin-gattify-api
 ```
 
-The npm package has a peer dependency on `@tauri-apps/api` 2.11.1.
+The npm package has a peer dependency on `@tauri-apps/api` 2.13.0 or a later 2.x.
 
 Register the plugin:
 
@@ -204,7 +204,7 @@ background delivery, L2CAP, mesh and internet fallback are outside v0.1.
 
 ## Development
 
-Requirements: Node 22+, npm 11+, Rust 1.89, and the platform SDKs for native
+Requirements: Node 22+, npm 11+, Rust 1.92, and the platform SDKs for native
 builds.
 
 ```sh
