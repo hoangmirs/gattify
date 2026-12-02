@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.3 - 2026-12-02
+
 - The crate needs Tauri 2.13 and accepts any later 2.x. It no longer pins
   `tauri` to one version, so an app can update Tauri without a new gattify.
   The npm package needs `@tauri-apps/api` 2.13 or a later 2.x. The minimum
