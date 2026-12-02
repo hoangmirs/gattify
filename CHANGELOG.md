@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.1.4 - 2026-12-02
+
 ## 0.1.3 - 2026-12-02
 
 - The crate needs Tauri 2.13 and accepts any later 2.x. It no longer pins
