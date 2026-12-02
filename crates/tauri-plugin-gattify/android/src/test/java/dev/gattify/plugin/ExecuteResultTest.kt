@@ -132,7 +132,7 @@ class ExecuteResultTest {
   @Test
   fun `a status reply is valid JSON with no extra keys`() {
     val reply = resolveJson("getState")
-    assertEquals(setOf("kind", "payload"), reply.keySet())
+    assertEquals(setOf("kind", "payload"), reply.keys().asSequence().toSet())
     assertFalse(reply.getString("payload").isEmpty())
   }
 }
